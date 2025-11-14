@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sankalpa V Hegde - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Animation -->
+    <div class="background-animation">
+        <div class="floating-particles"></div>
+        <canvas id="matrix-canvas"></canvas>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-glow"></div>
+                <span class="logo-text">SVH</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certificates" class="nav-link">Certificates</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="profile.html" class="nav-link profile-btn">Profile</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero fade-in" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">SANKALPA</span>
+                    <span class="title-line">V HEGDE</span>
+                </h1>
+                <div class="hero-subtitle">
+                    <span class="typing-text" id="typing-text">Web & Application Developer</span>
+                    <span class="cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    I'm a Computer Science and Engineering student with a passion for building innovative, user-focused solutions. My expertise web development, and software design. I enjoy working with Python, JavaScript, and frameworks like Flask.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fas fa-code"></i>
+                        View My Work
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fas fa-envelope"></i>
+                        Get In Touch
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-cube">
+                    <div class="cube-face front"></div>
+                    <div class="cube-face back"></div>
+                    <div class="cube-face right"></div>
+                    <div class="cube-face left"></div>
+                    <div class="cube-face top"></div>
+                    <div class="cube-face bottom"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-timeline">
+                <div class="about-item">
+                    <div class="about-content">
+                        <div class="profile-section">
+                            <div class="image-glow"></div>
+                            <img src="me.jpg" alt="Profile Picture" class="profile-img">
+                        </div>
+                        <h3>Who I Am</h3>
+                        <p>I specialize in creating AI-driven projects such as Recipe Finder and Meal Planning Platform etc. always striving to make a real-world impact through technology.</p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="13">0</span>
+                                <span class="stat-label">Projects</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="6">0</span>
+                                <span class="stat-label">Certificates</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="3">0</span>
+                                <span class="stat-label">Years Learning</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Skills Section -->
+<section class="skills" id="skills">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Skills & Technologies</h2>
+      <div class="title-underline"></div>
+    </div>
+    <div class="skills-timeline">
+
+      <!-- Programming Languages -->
+      <div class="skill-category-item">
+        <div class="skill-category-content">
+          <h3>Programming Languages</h3>
+          <div class="skill-items">
+            <div class="skill-tech">
+              <i class="fab fa-python"></i>
+              <span>Python</span>
+            </div>
+            <div class="skill-tech">
+              <i class="fab fa-js-square"></i>
+              <span>JavaScript</span>
+            </div>
+            <div class="skill-tech">
+              <i class="fab fa-java"></i>
+              <span>Java</span>
+            </div>
+            <div class="skill-tech">
+              <i class="fab fa-html5"></i>
+              <span>HTML5</span>
+            </div>
+            <div class="skill-tech">
+              <i class="fab fa-css3-alt"></i>
+              <span>CSS3</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Frameworks & Libraries -->
+      <div class="skill-category-item">
+        <div class="skill-category-content">
+          <h3>Frameworks & Libraries</h3>
+          <div class="skill-items">
+            <div class="skill-tech">
+              <i class="fas fa-flask"></i>
+              <span>Flask</span>
+            </div>
+            <div class="skill-tech">
+              <i class="fas fa-leaf"></i>
+              <span>Django</span>
+            </div>
+            <div class="skill-tech">
+              <i class="fas fa-robot"></i>
+              <span>Gemini AI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tools & Technologies -->
+      <div class="skill-category-item">
+        <div class="skill-category-content">
+          <h3>Tools & Technologies</h3>
+          <div class="skill-items">
+            <div class="skill-tech">
+              <i class="fas fa-database"></i>
+              <span>SQLite</span>
+            </div>
+            <div class="skill-tech">
+              <i class="fas fa-database"></i>
+              <span>MySQL</span>
+            </div>
+            <div class="skill-tech">
+              <i class="fas fa-microphone"></i>
+              <span>Voice Assistants</span>
+            </div>
+            <div class="skill-tech">
+              <i class="fas fa-comments"></i>
+              <span>Chatbots</span>
+            </div>
+            <div class="skill-tech">
+              <i class="fab fa-git-alt"></i>
+              <span>Git & GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- Education Section -->
+    <section class="education" id="education">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Education</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="education-timeline">
+                <div class="education-item">
+                    <div class="education-content">
+                        <h3>Bachelor of Technology</h3>
+                        <div class="institution">PES Institute of Technology & Management</div>
+                        <div class="duration">2023 - 2027</div>
+                        <p>Specializing in Computer Science and Engineering with focus on AI, web development, and software engineering.</p>
+                    </div>
+                </div>
+                <div class="education-item">
+                    <div class="education-content">
+                        <h3>Pre-University Course</h3>
+                        <div class="institution">GOVT PU COLLEGE, Sagar</div>
+                        <div class="duration">2020 - 2023</div>
+                        <p>Completed pre-university education with science stream, building foundation for engineering studies.</p>
+                    </div>
+                </div>
+                <div class="education-item">
+                    <div class="education-content">
+                        <h3>High School</h3>
+                        <div class="institution"> GOVT JUNIOR COLLEGE,Sagar</div>
+                        <div class="duration">2018 - 2020</div>
+                        <p>Completed secondary education with good academic performance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Projects Section -->
+<section class="projects" id="projects">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="projects-timeline">
+
+            <div class="project-item">
+                <div class="project-content">
+                    <h3>Recipe Finder and Meal Planning Platform 🥘</h3>
+                    <p>This project is an AI-powered web application built for intelligent cooking and comprehensive meal planning. Developed using Python Flask and a MySQL backend, it leverages Google's Gemini AI models to deliver cutting-edge features like AI recipe generation, nutrition analysis, dynamic meal planning, food image generation, and a user-friendly chat based assistant.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Flask</span>
+                        <span>Pandas</span>
+                        <span>Bootstrap</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <a href="https://github.com/sankalpapesitm/Recipe-Finder" class="project-btn" target="_blank">View Project</a>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-content">
+                    <h3>Medical Supply Management System 💊</h3>
+                    <p>A web-based project for medical shop management. The system tracks medical shops, inventory, and orders. It features user authentication, a shop management dashboard , item search, and audit logging of all actions via database triggers, The UI uses Bootstrap templates.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Flask</span>
+                        <span>Bootstrap</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span> 
+                    </div>
+                    <a href="https://github.com/sankalpapesitm/medical-supply-management-system-dbms-project-master" class="project-btn" target="_blank">View Project</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    
+<!-- Certificates Section -->
+<section class="certificates" id="certificates">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Certificates</h2>
+      <div class="title-underline"></div>
+    </div>
+    <div class="certificates-timeline">
+
+      <div class="certificate-item">
+        <div class="certificate-content">
+          <div class="certificate-icon">
+            <i class="fas fa-code"></i>
+          </div>
+          <h3>Java Basics</h3>
+          <p class="cert-provider">Udemy - Sept 2024</p>
+          <a href="https://github.com/sankalpapesitm/sankalpa001/blob/main/Java.pdf" class="cert-link" target="_blank">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="certificate-item">
+        <div class="certificate-content">
+          <div class="certificate-icon">
+            <i class="fas fa-python"></i>
+          </div>
+          <h3>Python Basics</h3>
+          <p class="cert-provider">HackerRank - Nov 2024</p>
+          <a href="https://github.com/sankalpapesitm/sankalpa001/blob/main/python.png" class="cert-link" target="_blank">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="certificate-item">
+        <div class="certificate-content">
+          <div class="certificate-icon">
+            <i class="fas fa-database"></i>
+          </div>
+          <h3>HTML5</h3>
+          <p class="cert-provider">InfosysSpringboard - March 2025</p>
+          <a href="https://github.com/sankalpapesitm/sankalpa001/blob/main/HTML5.pdf" class="cert-link" target="_blank">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="certificate-item">
+        <div class="certificate-content">
+          <div class="certificate-icon">
+            <i class="fas fa-c"></i>
+          </div>
+          <h3>CSS3</h3>
+          <p class="cert-provider">InfosysSpringboard - March 2025</p>
+          <a href="https://github.com/sankalpapesitm/sankalpa001/blob/main/CSS3.pdf" class="cert-link" target="_blank">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="certificate-item">
+        <div class="certificate-content">
+          <div class="certificate-icon">
+            <i class="fas fa-network-wired"></i>
+          </div>
+          <h3>JavaScript</h3>
+          <p class="cert-provider">InfosysSpringboard - March 2025</p>
+          <a href="https://github.com/sankalpapesitm/sankalpa001/blob/main/JavaScript.pdf" class="cert-link" target="_blank">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="certificate-item">
+        <div class="certificate-content">
+          <div class="certificate-icon">
+            <i class="fas fa-laptop-code"></i>
+          </div>
+          <h3>Front End Web Developer</h3>
+          <p class="cert-provider">InfosysSpringBoard - March 2025</p>
+          <a href="https://github.com/sankalpapesitm/sankalpa001/blob/main/Front%20End%20Web%20Developer%20Certi%20cation.pdf" class="cert-link" target="_blank">View Certificate</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+91 9353791409</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>sankalpavh@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p> Msil Gowdan Sorba Road, Sagar.(577401)</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/sankalpa-v-hegde-3284b12b9/"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/sankalpapesitm"><i class="fab fa-github"></i></a>
+                        <a href="mailto:sankalpavh@gmail.com">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+
+                        
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="text" placeholder="Subject" required>
+                    <textarea placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Sankalpa V Hegde. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Modal for Project Details -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
+
+
+
+
